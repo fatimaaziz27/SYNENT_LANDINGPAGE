@@ -50,11 +50,17 @@ The project focuses on building a responsive user interface using core web techn
 
 ### Desktop View
 
-![NEXORA Desktop Preview](assets/screenshots/desktop-preview.png)
+![NEXORA Desktop Preview 1](assets/screenshots/desktop-preview1.jpeg)
+
+![NEXORA Desktop Preview 2](assets/screenshots/desktop-preview2.jpeg)
 
 ### Mobile View
 
-![NEXORA Mobile Preview](assets/screenshots/mobile-preview.png)
+![NEXORA Mobile Preview 1](assets/screenshots/mobile-preview1.jpeg)
+
+![NEXORA Mobile Preview 2](assets/screenshots/mobile-preview2.jpeg)
+
+![NEXORA Mobile Preview 3](assets/screenshots/mobile-preview3.jpeg)
 
 ## Project Structure
 
@@ -63,11 +69,14 @@ synent-task2-landingpage-fatima/
 │
 ├── assets/
 │   ├── images/
-│   │   └── hero-background.webp
+│   │   └── hero-background (image file)
 │   │
 │   └── screenshots/
-│       ├── desktop-preview.png
-│       └── mobile-preview.png
+│       ├── desktop-preview1.jpeg
+│       ├── desktop-preview2.jpeg
+│       ├── mobile-preview1.jpeg
+│       ├── mobile-preview2.jpeg
+│       └── mobile-preview3.jpeg
 │
 ├── css/
 │   └── style.css
