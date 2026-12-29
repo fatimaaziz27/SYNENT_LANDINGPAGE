@@ -1,0 +1,725 @@
+============================================================
+       SYNENT TECHNOLOGIES – WEB DEVELOPMENT INTERNSHIP
+             TASK 2: RESPONSIVE LANDING PAGE
+============================================================
+
+PROJECT NAME: NEXORA
+PROJECT TYPE: Responsive Landing Page
+TASK NUMBER: 2
+TASK LEVEL: Basic – UI & Fundamentals
+TECHNOLOGIES: HTML5 AND CSS3
+CODE EDITOR: VISUAL STUDIO CODE
+GITHUB REPOSITORY: synent-task2-landingpage-fatima
+
+============================================================
+1. INTERNSHIP ASSIGNMENT
+============================================================
+
+I have been selected for the Web Development and Designing Internship Program at Synent Technologies.
+
+The internship requires me to complete a minimum of three projects from the provided task list.
+
+I have selected:
+
+TASK 2: Responsive Landing Page
+TASK 5: To-Do List Web App
+TASK 6: API Integration Project
+
+This document focuses on Task 2.
+
+OFFICIAL TASK 2 REQUIREMENTS:
+
+Objective:
+Design a landing page for any product or service.
+
+Requirements:
+- Use HTML and CSS.
+- Create a fully responsive landing page.
+- Include a Hero Section.
+- Include 3–4 Features.
+- Include a Footer.
+- Ensure proper layout on mobile and desktop.
+
+Output:
+A properly structured and responsive landing page.
+
+============================================================
+2. PROJECT OVERVIEW
+============================================================
+
+PROJECT NAME: NEXORA
+
+COMPANY TYPE:
+Fictional Technology and Digital Solutions Company.
+
+PROJECT DESCRIPTION:
+
+NEXORA is a fictional technology company providing modern digital solutions to businesses.
+
+The landing page will introduce the company, explain its services, highlight its key features and encourage visitors to explore its solutions.
+
+PROJECT GOAL:
+
+Build a professional, modern, clean and responsive single-page website using HTML5 and CSS3.
+
+TARGET:
+A professional technology/SaaS-style landing page.
+
+============================================================
+3. BRAND IDENTITY AND DESIGN DIRECTION
+============================================================
+
+Brand Name:
+NEXORA
+
+Industry:
+Technology and Digital Solutions
+
+Design Style:
+- Modern
+- Professional
+- Minimal
+- Clean
+- User-friendly
+- Responsive
+
+COLOUR PALETTE:
+
+Primary Colour:
+Dark Navy
+
+Secondary Colour:
+White
+
+Accent Colour:
+Electric Blue
+
+Suggested colour codes:
+
+Dark Navy: #030B1F
+White: #FFFFFF
+Electric Blue: #2563EB
+Light Background: #F5F7FB
+Dark Text: #111827
+Muted Text: #64748B
+
+TYPOGRAPHY:
+
+Use clean and readable modern typography.
+
+Design Guidelines:
+
+- Maintain consistent spacing.
+- Use proper alignment.
+- Keep headings clear and readable.
+- Avoid unnecessary decorations.
+- Use subtle hover effects.
+- Use smooth CSS transitions.
+- Maintain consistent button styles.
+- Keep the design professional.
+- Avoid excessive animations.
+
+============================================================
+4. WEBSITE STRUCTURE
+============================================================
+
+The website will be a single-page landing page.
+
+Required sections:
+
+1. Header and Navigation
+2. Hero Section
+3. Features Section
+4. Footer
+
+An additional About section may be included to support the navigation, but it is not an official mandatory requirement.
+
+------------------------------------------------------------
+SECTION 1: HEADER AND NAVIGATION
+------------------------------------------------------------
+
+PURPOSE:
+
+The header introduces the brand and helps visitors navigate the website.
+
+REQUIREMENTS:
+
+- NEXORA logo or text logo.
+- Home navigation link.
+- About navigation link.
+- Services navigation link.
+- Contact navigation link.
+- Proper spacing and alignment.
+- Consistent colour scheme.
+
+FUNCTIONALITY:
+
+Navigation links should navigate to their corresponding sections.
+
+The header should be responsive and should not overflow on smaller screens.
+
+------------------------------------------------------------
+SECTION 2: HERO SECTION
+------------------------------------------------------------
+
+PURPOSE:
+
+The hero section is the first major section visitors see.
+
+REQUIREMENTS:
+
+- Main heading introducing NEXORA.
+- Short company description.
+- Call-to-Action (CTA) button.
+- Relevant visual element or illustration.
+- Proper text hierarchy.
+- Attractive layout.
+- Responsive design.
+
+CONTENT DIRECTION:
+
+Introduce NEXORA as a modern technology company providing innovative digital solutions.
+
+The CTA should direct visitors to an appropriate section of the website.
+
+------------------------------------------------------------
+SECTION 3: FEATURES SECTION
+------------------------------------------------------------
+
+PURPOSE:
+
+Explain the company's main features and services.
+
+INCLUDE 3–4 FEATURE CARDS.
+
+Suggested features:
+
+1. Innovative Technology
+   Description: Modern technology solutions designed to help businesses grow.
+
+2. Smart Digital Solutions
+   Description: Practical digital solutions that improve business operations.
+
+3. Reliable Performance
+   Description: Dependable solutions designed for smooth and efficient performance.
+
+4. Dedicated Support
+   Description: Professional assistance to help businesses with their digital needs.
+
+Each card should include:
+
+- Suitable icon or visual element.
+- Feature title.
+- Short description.
+
+DESIGN:
+
+- Consistent card dimensions.
+- Proper spacing.
+- Clean typography.
+- Subtle hover effects.
+- Responsive card layout.
+
+------------------------------------------------------------
+SECTION 4: FOOTER
+------------------------------------------------------------
+
+PURPOSE:
+
+Provide useful information and links at the bottom of the website.
+
+REQUIREMENTS:
+
+- NEXORA brand name.
+- Short company description.
+- Useful navigation links.
+- Social media links if included.
+- Copyright information.
+
+Ensure that the footer is properly aligned and responsive.
+
+============================================================
+5. PROJECT FOLDER STRUCTURE
+============================================================
+
+Create the following structure in VS Code:
+
+SYNENT_LANDINGPAGE/
+|
+|-- index.html
+|
+|-- css/
+|   |-- style.css
+|
+|-- assets/
+|   |-- images/
+|
+|-- README.md
+|
+|-- .gitignore
+
+FILE PURPOSES:
+
+index.html:
+Contains the HTML structure of the website.
+
+css/style.css:
+Contains all CSS styling and responsive rules.
+
+assets/images/:
+Stores project images and other local visual assets.
+
+README.md:
+Contains project information, technologies, features and setup instructions.
+
+.gitignore:
+Specifies files that Git should ignore.
+
+============================================================
+6. TECHNOLOGIES AND THEIR PURPOSES
+============================================================
+
+HTML5:
+
+Used to create the structure and content of the webpage.
+
+Important concepts:
+
+- HTML document structure.
+- Semantic HTML.
+- Headings and paragraphs.
+- Links and buttons.
+- Images.
+- Sections.
+- Header.
+- Main.
+- Footer.
+
+CSS3:
+
+Used to style and design the webpage.
+
+Important concepts:
+
+- Selectors.
+- Colours.
+- Backgrounds.
+- Fonts.
+- Margins.
+- Padding.
+- Borders.
+- Border radius.
+- Box model.
+- Flexbox.
+- CSS Grid.
+- Hover effects.
+- Transitions.
+- Media queries.
+- Responsive design.
+
+JAVASCRIPT:
+
+Not required for this assignment.
+
+Avoid introducing unnecessary frameworks or libraries.
+
+============================================================
+7. RESPONSIVE DESIGN REQUIREMENTS
+============================================================
+
+The website must work properly across different screen sizes.
+
+TESTING WIDTHS:
+
+Mobile:
+375px
+425px
+
+Tablet:
+768px
+
+Desktop:
+1024px
+1440px
+
+CHECK THE FOLLOWING:
+
+- No horizontal scrolling.
+- No overlapping elements.
+- No text overflow.
+- Navigation fits properly.
+- Images remain within containers.
+- Feature cards align correctly.
+- Buttons remain usable.
+- Text remains readable.
+- Sections maintain proper spacing.
+
+Use CSS media queries to adjust the layout.
+
+============================================================
+8. DEVELOPMENT ROADMAP – 10 STAGES
+============================================================
+
+STAGE 1: HTML DOCUMENT STRUCTURE
+
+Create the basic HTML document.
+
+Include:
+
+- DOCTYPE.
+- HTML element.
+- Head.
+- Character encoding.
+- Viewport metadata.
+- Description.
+- Page title.
+- CSS stylesheet connection.
+- Body.
+- Main element.
+
+STAGE 2: HEADER AND NAVIGATION
+
+Build:
+
+- Brand logo.
+- Navigation links.
+- Header layout.
+- Proper alignment.
+
+STAGE 3: HERO SECTION
+
+Build:
+
+- Main heading.
+- Description.
+- CTA button.
+- Visual element.
+
+STAGE 4: FEATURES SECTION
+
+Build:
+
+- Features heading.
+- Three or four feature cards.
+- Feature descriptions.
+- Icons or visual elements.
+
+STAGE 5: FOOTER
+
+Build:
+
+- Company information.
+- Navigation links.
+- Social links if included.
+- Copyright.
+
+STAGE 6: CSS STYLING
+
+Style all sections.
+
+Focus on:
+
+- Colour palette.
+- Typography.
+- Spacing.
+- Layout.
+- Buttons.
+- Cards.
+- Backgrounds.
+- Borders.
+- Hover effects.
+
+STAGE 7: RESPONSIVE DESIGN
+
+Use media queries.
+
+Test mobile, tablet and desktop layouts.
+
+STAGE 8: TESTING AND DEBUGGING
+
+Check:
+
+- HTML structure.
+- CSS errors.
+- Navigation links.
+- Responsive behaviour.
+- Visual alignment.
+- Browser display.
+- Accessibility basics.
+
+STAGE 9: GITHUB DOCUMENTATION AND COMMITS
+
+Prepare:
+
+- README.md.
+- Project screenshots.
+- Meaningful commits.
+- Public repository.
+
+STAGE 10: FINAL REVIEW AND SUBMISSION
+
+Prepare:
+
+- Final website.
+- GitHub repository.
+- Demonstration video.
+- LinkedIn post.
+- Submission links.
+
+============================================================
+9. GITHUB REQUIREMENTS
+============================================================
+
+OFFICIAL INTERNSHIP REQUIREMENTS:
+
+- Public GitHub repository.
+- Separate repository for each task.
+- Minimum five meaningful commits.
+- Required naming convention.
+
+NAMING FORMAT:
+
+synent-tasknumber-projectname-yourname
+
+MY REPOSITORY:
+
+synent-task2-landingpage-fatima
+
+SUGGESTED COMMIT HISTORY:
+
+1. Initial project setup and HTML structure.
+2. Add header and navigation section.
+3. Implement hero section.
+4. Add features and footer sections.
+5. Complete responsive CSS styling.
+6. Improve layout and fix responsive issues.
+7. Add project documentation.
+
+Use meaningful commit messages that accurately describe the actual changes.
+
+============================================================
+10. README.md REQUIREMENTS
+============================================================
+
+The README should include:
+
+1. Project Title.
+2. Project Description.
+3. Internship Information.
+4. Features.
+5. Technologies Used.
+6. Project Structure.
+7. Screenshots.
+8. How to Run Locally.
+9. Responsive Design Information.
+10. Author Information.
+
+Do not exaggerate project functionality.
+
+============================================================
+11. TESTING CHECKLIST
+============================================================
+
+HTML:
+
+[ ] Correct HTML5 document structure.
+[ ] Proper semantic elements.
+[ ] Correct heading hierarchy.
+[ ] All tags properly closed.
+[ ] Correct stylesheet path.
+[ ] Appropriate page title.
+[ ] Viewport metadata included.
+
+HEADER:
+
+[ ] Logo visible.
+[ ] Navigation links work.
+[ ] Proper alignment.
+[ ] No overflow on mobile.
+
+HERO:
+
+[ ] Heading visible.
+[ ] Description readable.
+[ ] CTA button works.
+[ ] Visual element displays correctly.
+
+FEATURES:
+
+[ ] Three or four features included.
+[ ] All feature titles visible.
+[ ] Descriptions readable.
+[ ] Cards properly aligned.
+[ ] Responsive layout works.
+
+FOOTER:
+
+[ ] Company name visible.
+[ ] Useful links included.
+[ ] Copyright included.
+[ ] Proper spacing.
+
+RESPONSIVENESS:
+
+[ ] 375px tested.
+[ ] 425px tested.
+[ ] 768px tested.
+[ ] 1024px tested.
+[ ] 1440px tested.
+[ ] No horizontal scrolling.
+[ ] No overlapping content.
+[ ] Images resize properly.
+
+GITHUB:
+
+[ ] Repository is public.
+[ ] Correct repository name.
+[ ] At least five meaningful commits.
+[ ] README completed.
+[ ] Project files uploaded.
+
+============================================================
+12. DEMONSTRATION VIDEO REQUIREMENTS
+============================================================
+
+The internship requires a demonstration video.
+
+DURATION:
+1–3 minutes.
+
+UPLOAD:
+LinkedIn or YouTube.
+
+VIDEO CONTENT:
+
+1. Introduce yourself.
+2. Introduce the NEXORA project.
+3. Demonstrate the website.
+4. Show the navigation.
+5. Demonstrate the hero section.
+6. Explain the features.
+7. Show the footer.
+8. Demonstrate responsive design.
+9. Explain the technologies used.
+
+INTRODUCTION EXAMPLE:
+
+"Hello, my name is Fatima Aziz. I am participating in the Web Development and Designing Internship Program at Synent Technologies.
+
+For Task 2, I developed a responsive landing page for a fictional technology company called NEXORA using HTML5 and CSS3."
+
+Explain the project honestly and demonstrate your own implementation.
+
+============================================================
+13. LINKEDIN SHARING REQUIREMENTS
+============================================================
+
+After completing the project, publish a LinkedIn post.
+
+Include:
+
+- Project name.
+- Internship name.
+- Technologies used.
+- Main features.
+- What you learned.
+- GitHub repository link.
+- Project demonstration video link.
+
+TAG:
+
+@Synent Technologies
+
+HASHTAGS:
+
+#internship
+#webdevelopment
+#learning
+#technology
+
+============================================================
+14. FINAL SUBMISSION REQUIREMENTS
+============================================================
+
+The internship email provides a Google Form for submission.
+
+For each completed project, prepare:
+
+- GitHub repository link.
+- Demonstration video link.
+
+Before submitting, verify that:
+
+[ ] Project is complete.
+[ ] Website works properly.
+[ ] Repository is public.
+[ ] README is available.
+[ ] Minimum five meaningful commits exist.
+[ ] Video is uploaded.
+[ ] Video link works.
+[ ] LinkedIn post is published.
+[ ] Submission form is completed.
+
+SUBMISSION DEADLINE:
+15 FEBRUARY 2027.
+
+INTERNSHIP START DATE:
+5 JANUARY 2027.
+
+============================================================
+15. DEVELOPMENT WORKFLOW
+============================================================
+
+MY DEVELOPMENT ENVIRONMENT:
+
+Visual Studio Code.
+
+MY MAIN IMPLEMENTATION:
+
+I will write my own code independently.
+
+BACKUP IMPLEMENTATION:
+
+Claude will maintain a separate reference implementation.
+
+CHATGPT:
+
+My primary mentor for explanations, guidance, code review and debugging.
+
+GITHUB:
+
+Version control and project hosting.
+
+IMPORTANT RULES:
+
+- Understand the code before using it.
+- Do not blindly copy AI-generated code.
+- Write code independently.
+- Ask questions when concepts are unclear.
+- Test every section.
+- Fix errors before moving to the next stage.
+- Maintain meaningful Git commits.
+- Keep the implementation within the official assignment requirements.
+
+============================================================
+16. FINAL PROJECT GOAL
+============================================================
+
+By completing this project, I should be able to:
+
+1. Build a complete single-page landing website.
+2. Understand HTML5 document structure.
+3. Use semantic HTML elements.
+4. Style a website using CSS3.
+5. Understand Flexbox and CSS Grid.
+6. Create responsive layouts.
+7. Use CSS media queries.
+8. Organise a frontend project properly.
+9. Use Git and GitHub.
+10. Explain my project confidently during evaluation.
+
+The final project must be clean, responsive, functional, properly documented and suitable for my internship portfolio.
+
+============================================================
+                 END OF PROJECT GUIDE
+============================================================
