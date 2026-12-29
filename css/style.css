@@ -144,7 +144,7 @@ footer[id] {
     isolation: isolate;
     overflow: hidden;
 
-    background: url("../assets/images/hero-illustration.svg") center center / cover no-repeat;
+    background-color: var(--navy);
 
     color: var(--white);
     padding: 100px 0;
@@ -153,13 +153,39 @@ footer[id] {
 .hero-inner {
     position: relative;
     z-index: 1;
-    display: flex;
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
     align-items: center;
+    gap: 32px;
     min-height: 380px;
 }
 
 .hero-text {
-    max-width: 680px;
+    max-width: 520px;
+}
+
+.hero-illustration {
+    position: relative;
+    height: 380px;
+    min-width: 0;
+    overflow: hidden;
+}
+
+.hero-illustration::after {
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, var(--navy), transparent 18%, transparent 82%, var(--navy)),
+        linear-gradient(0deg, var(--navy), transparent 12%, transparent 88%, var(--navy));
+    content: "";
+    pointer-events: none;
+}
+
+.hero-illustration img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right center;
 }
 
 .eyebrow {
@@ -317,14 +343,30 @@ footer[id] {
         padding: 56px 0;
     }
 
-    .hero {
-        background: url("../assets/images/hero-illustration.svg") 68% center / auto 100% no-repeat;
+    .hero-inner {
+        grid-template-columns: 1fr;
+        justify-content: center;
+        gap: 28px;
+        min-height: 0;
+        text-align: center;
     }
 
-    .hero-inner {
-        justify-content: center;
-        min-height: 340px;
-        text-align: center;
+    .hero-text {
+        max-width: 560px;
+        margin-inline: auto;
+    }
+
+    .hero-illustration {
+        width: min(100%, 560px);
+        height: auto;
+        margin-inline: auto;
+    }
+
+    .hero-illustration img {
+        width: 160%;
+        height: auto;
+        max-width: none;
+        transform: translateX(-42%);
     }
 
     .footer-inner {
@@ -373,7 +415,7 @@ footer[id] {
     }
 
     .hero-inner {
-        min-height: 320px;
+        gap: 20px;
     }
 
     .hero h1 {
