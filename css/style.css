@@ -1,5 +1,5 @@
 
-/* ---------- Variables ---------- */
+/* ---------- 1. Variables ---------- */
 :root {
     --navy: #0b1530;
     --navy-light: #16244a;
@@ -14,7 +14,7 @@
     --header-height: 72px;
 }
 
-/* ---------- Base ---------- */
+/* ---------- 2. Base ---------- */
 *,
 *::before,
 *::after {
@@ -67,7 +67,7 @@ h2 {
     margin-inline: auto;
 }
 
-/* ---------- Skip Link ---------- */
+/* ---------- 3. Skip Link ---------- */
 .skip-link {
     position: absolute;
     top: -100px;
@@ -84,7 +84,7 @@ h2 {
     top: 16px;
 }
 
-/* ---------- Header ---------- */
+/* ---------- 4. Header ---------- */
 .site-header {
     position: sticky;
     top: 0;
@@ -138,42 +138,23 @@ footer[id] {
     scroll-margin-top: var(--header-height);
 }
 
-/* ---------- Hero Section ---------- */
+/* ---------- 5. Hero Section ---------- */
 .hero {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    background: linear-gradient(160deg, var(--navy), var(--navy-light));
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(11, 21, 48, 0.08) 0%,
+            rgba(11, 21, 48, 0) 65%
+        ),
+        url("../assets/images/hero-illustration.svg")
+        center center / cover no-repeat;
+
     color: var(--white);
     padding: 100px 0;
-}
-
-/* Large decorative blue circle */
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 340px;
-    height: 340px;
-    border-radius: 50%;
-    background: rgba(37, 99, 235, 0.18);
-    top: -120px;
-    right: 8%;
-    filter: blur(3px);
-    pointer-events: none;
-}
-
-/* Decorative rotated square */
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 190px;
-    height: 190px;
-    border: 2px solid rgba(110, 162, 255, 0.3);
-    border-radius: 35px;
-    transform: rotate(35deg);
-    bottom: -100px;
-    right: 20%;
-    pointer-events: none;
 }
 
 .hero-inner {
@@ -207,6 +188,7 @@ footer[id] {
     margin-bottom: 32px;
 }
 
+/* Hero Button */
 .button {
     display: inline-block;
     padding: 14px 28px;
@@ -227,7 +209,7 @@ footer[id] {
     outline-offset: 4px;
 }
 
-/* ---------- About and Features ---------- */
+/* ---------- 6. About and Features ---------- */
 .section {
     padding: 80px 0;
     text-align: center;
@@ -293,7 +275,7 @@ footer[id] {
     color: var(--muted);
 }
 
-/* ---------- Footer ---------- */
+/* ---------- 7. Footer ---------- */
 .site-footer {
     background: var(--navy);
     color: var(--white);
@@ -326,7 +308,7 @@ footer[id] {
     text-align: center;
 }
 
-/* ---------- Responsive Design ---------- */
+/* ---------- 8. Responsive Design ---------- */
 
 /* Tablets and smaller laptops */
 @media (max-width: 1024px) {
@@ -342,15 +324,26 @@ footer[id] {
         padding: 56px 0;
     }
 
-    .hero-inner,
-    .footer-inner {
-        grid-template-columns: 1fr;
-        text-align: center;
+    .hero {
+        background:
+            linear-gradient(
+                rgba(11, 21, 48, 0.35),
+                rgba(11, 21, 48, 0.35)
+            ),
+            url("../assets/images/hero-illustration.svg")
+            68% center / auto 100% no-repeat,
+            var(--navy);
     }
 
     .hero-inner {
         justify-content: center;
         min-height: 340px;
+        text-align: center;
+    }
+
+    .footer-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
     }
 
     .hero-intro,
@@ -360,20 +353,6 @@ footer[id] {
 
     .footer-inner .nav-list {
         justify-content: center;
-    }
-
-    .hero::before {
-        width: 260px;
-        height: 260px;
-        right: -80px;
-        top: -100px;
-    }
-
-    .hero::after {
-        width: 150px;
-        height: 150px;
-        right: 8%;
-        bottom: -90px;
     }
 }
 
@@ -419,20 +398,6 @@ footer[id] {
         font-size: 1rem;
     }
 
-    .hero::before {
-        width: 190px;
-        height: 190px;
-        right: -90px;
-        top: -70px;
-    }
-
-    .hero::after {
-        width: 110px;
-        height: 110px;
-        right: 5%;
-        bottom: -70px;
-    }
-
     .feature-grid {
         grid-template-columns: 1fr;
         gap: 18px;
@@ -447,7 +412,7 @@ footer[id] {
     }
 }
 
-/* ---------- Reduced Motion Accessibility ---------- */
+/* ---------- 9. Reduced Motion Accessibility ---------- */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
@@ -460,13 +425,4 @@ footer[id] {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
     }
-}
-
-@media (min-width: 1280px) {
-    .hero {
-        background: url("../assets/images/hero-background.svg") right center / auto 100% no-repeat,
-                    linear-gradient(160deg, var(--navy), var(--navy-light));
-    }
-    .hero-text { max-width: 460px; }
-    .hero-image { visibility: hidden; }  /* hides the small image */
 }
