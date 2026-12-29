@@ -2,7 +2,15 @@
 
 A modern, responsive landing page for **NEXORA**, a fictional technology and digital solutions company. This project was developed as **Task 2** of the Synent Technologies Web Development and Designing Internship.
 
-\<p align="center">   \<a href="[https://fatimaaziz27.github.io/synent-task2-landingpage-fatima/](https://fatimaaziz27.github.io/synent-task2-landingpage-fatima/)">     \<strong>View Live Website\</strong>   \</a>   \&nbsp; | \&nbsp;   \<a href="[https://github.com/fatimaaziz27/synent-task2-landingpage-fatima](https://github.com/fatimaaziz27/synent-task2-landingpage-fatima)">     \<strong>View Source Code\</strong>   \</a> \</p>
+<p align="center">
+  <a href="https://fatimaaziz27.github.io/synent-task2-landingpage-fatima/">
+    <strong>View Live Website</strong>
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/fatimaaziz27/synent-task2-landingpage-fatima">
+    <strong>View Source Code</strong>
+  </a>
+</p>
 
 ---
 
@@ -25,16 +33,16 @@ The project focuses on building a responsive user interface using core web techn
 
 ## Technologies Used
 
-| Technology        | Purpose                              |
-| ----------------- | ------------------------------------ |
-| HTML5             | Page structure and semantic elements |
-| CSS3              | Styling and responsive layouts       |
-| CSS Grid          | Feature cards and footer layout      |
-| Flexbox           | Header and content alignment         |
-| CSS Media Queries | Responsive behavior                  |
-| Inline SVG        | Feature card icons                   |
-| Git & GitHub      | Version control and project hosting  |
-| GitHub Pages      | Website deployment                   |
+| Technology | Purpose |
+|---|---|
+| HTML5 | Page structure and semantic elements |
+| CSS3 | Styling and responsive layouts |
+| CSS Grid | Feature cards and footer layout |
+| Flexbox | Header and content alignment |
+| CSS Media Queries | Responsive behavior |
+| Inline SVG | Feature card icons |
+| Git & GitHub | Version control and project hosting |
+| GitHub Pages | Website deployment |
 
 **No JavaScript, CSS frameworks, or external UI libraries are used.**
 
@@ -42,19 +50,11 @@ The project focuses on building a responsive user interface using core web techn
 
 ### Desktop View
 
-\<!-- Add your desktop screenshot here -->
-
-\<!-- Save the screenshot as assets/images/desktop-preview\.png -->
-
-
+![NEXORA Desktop Preview](assets/screenshots/desktop-preview.png)
 
 ### Mobile View
 
-\<!-- Add your mobile screenshot here -->
-
-\<!-- Save the screenshot as assets/images/mobile-preview\.png -->
-
-
+![NEXORA Mobile Preview](assets/screenshots/mobile-preview.png)
 
 ## Project Structure
 
@@ -62,8 +62,12 @@ The project focuses on building a responsive user interface using core web techn
 synent-task2-landingpage-fatima/
 │
 ├── assets/
-│   └── images/
-│       └── hero-background.svg
+│   ├── images/
+│   │   └── hero-background.webp
+│   │
+│   └── screenshots/
+│       ├── desktop-preview.png
+│       └── mobile-preview.png
 │
 ├── css/
 │   └── style.css
@@ -72,8 +76,6 @@ synent-task2-landingpage-fatima/
 ├── .gitignore
 └── README.md
 ```
-
-*The project structure above shows the main files. Update the image filename if your actual asset uses a different name.*
 
 ## Responsive Design
 
@@ -109,21 +111,21 @@ You can also open the folder in **Visual Studio Code** and use the Live Server e
 
 ## Live Demo
 
-**Website:**
-[https://fatimaaziz27.github.io/synent-task2-landingpage-fatima/](https://fatimaaziz27.github.io/synent-task2-landingpage-fatima/)
+**Website:**  
+https://fatimaaziz27.github.io/synent-task2-landingpage-fatima/
 
-**Repository:**
-[https://github.com/fatimaaziz27/synent-task2-landingpage-fatima](https://github.com/fatimaaziz27/synent-task2-landingpage-fatima)
+**Repository:**  
+https://github.com/fatimaaziz27/synent-task2-landingpage-fatima
 
 ## Internship Information
 
-| Detail       | Information                      |
-| ------------ | -------------------------------- |
-| Organization | Synent Technologies              |
-| Internship   | Web Development and Designing    |
-| Task         | Task 2 — Responsive Landing Page |
-| Project      | NEXORA                           |
-| Developer    | Fatima Aziz                      |
+| Detail | Information |
+|---|---|
+| Organization | Synent Technologies |
+| Internship | Web Development and Designing |
+| Task | Task 2 — Responsive Landing Page |
+| Project | NEXORA |
+| Developer | Fatima Aziz |
 
 ## What I Learned
 
